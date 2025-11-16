@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BookShelf</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="wrapper">
+
+        <header>
+
+            <!-- SEARCH BAR -->
+            <div class="search-bar">
+                <input type="text" placeholder="Search by title, author, or genre...">
+                <button>Search</button>
+            </div>
+
+            <nav>
+                <h2>BookShelf</h2>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#genres">Genres</a></li>
+                    <li><a href="#form">Sign In</a></li>
+                    <li><a href="#">Donate</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <section class="hero">
+            <h1>Read Whenever, Wherever</h1>
+            <p>Access thousands of books across all genres always for free</p>
+            <button>Recommendations</button>
+        </section>
+
+        <section class="genres" id="genres">
+            <h2>Popular Genres</h2>
+
+            <div class="genre-grid">
+                <div class="card fiction">Fiction</div>
+                <div class="card mystery">Mystery</div>
+                <div class="card romance">Romance</div>
+                <div class="card scifi">Sci-Fi</div>
+                <div class="card history">History</div>
+                <div class="card selfhelp">Self-Help</div>
+            </div>
+        </section>
+
+        <section class="why">
+            <h2>Choose Bookshelf</h2>
+            <div class="why-flex">
+                <div class="why-box">
+    <p>
+        Choose bookshelf because it represents organized knowledge, easy accessibility,
+        and a structured way to explore different categories without overwhelming the reader. And then who says no to free books!?
+    </p>
+</div>
+
+            </div>
+        </section>
+
+        <section class="form-section" id="form">
+            <h2>Sign in to become a Part of Our Community</h2>
+            <form>
+                <label for="name">Name</label>
+                <input id="name" type="text" required>
+
+                <label for="email">Email</label>
+                <input id="email" type="email" required>
+
+                <label for="username">Username</label>
+                <input id="username" type="text" required>
+
+                <label for="genre">Preffered Genre</label>
+                <select id="genre">
+                    <option>Fiction</option>
+                    <option>Mystery</option>
+                    <option>Romance</option>
+                    <option>Sci-Fi</option>
+                </select>
+
+                <fieldset>
+                    <legend>Account Type</legend>
+                    <label><input type="radio" name="acc"> Reader</label>
+                    <label><input type="radio" name="acc"> Donor</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Preferences</legend>
+                    <label><input type="checkbox"> Weekly updates</label><br>
+                    <label><input type="checkbox"> New releases</label><br>
+                    <label><input type="checkbox"> Recommendations</label>
+                </fieldset>
+
+                <label for="reason">Your Comments</label>
+                <textarea id="reason" rows="4"></textarea>
+
+                <button type="submit">Submit</button>
+            </form>
+        </section>
+
+        <footer>
+            © 2025 Bookshelf — All Rights Reserved
+        </footer>
+
+    </div>
+</body>
+</html>

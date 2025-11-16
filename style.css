@@ -1,0 +1,215 @@
+:root {
+    --bg: #f3f4f6;
+    --primary: #3a4a63;
+    --accent: #6b8fb8;
+    --text: #1f2937;
+
+    --genre-bg: #e7eef7;
+    --why-bg: #83b3cf;
+}
+
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family: Arial, sans-serif; background: var(--bg); color: var(--text); }
+
+/* GLOBAL GRID */
+.wrapper {
+    display:grid;
+    grid-template-columns:1fr;
+    gap:40px;
+}
+
+header {
+    background: var(--primary);
+    color:white;
+    padding:20px;
+}
+
+/* SEARCH BAR */
+.search-bar {
+    display:flex;
+    gap:10px;
+    margin-bottom:15px;
+}
+.search-bar input {
+    flex:1;
+    padding:10px;
+    border:none;
+    border-radius:4px;
+}
+.search-bar button {
+    padding:10px 18px;
+    background:var(--accent);
+    color:white;
+    border:none;
+    border-radius:4px;
+    cursor:pointer;
+}
+.search-bar button:hover { opacity:0.9; }
+
+/* NAV */
+nav { display:flex; justify-content:space-between; align-items:center; }
+nav ul { display:flex; gap:20px; list-style:none; }
+nav a { color:white; text-decoration:none; font-size:15px; }
+nav a:hover { text-decoration:underline; }
+
+/* HERO */
+.hero {
+    padding:60px 20px;
+    text-align:center;
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+        url('https://images.unsplash.com/photo-1524995997946-a1c2e315a42f');
+    background-size:cover;
+    background-position:center;
+    color:white;
+}
+.hero h1 { font-size:40px; margin-bottom:10px; }
+.hero p { margin-bottom:20px; }
+.hero button {
+    padding:12px 25px;
+    border:none;
+    background: var(--accent);
+    color:white;
+    cursor:pointer;
+    font-size:16px;
+    border-radius:4px;
+    transition:0.3s;
+}
+.hero button:hover { transform:scale(1.05); }
+
+/* GENRES */
+.genres { padding:20px; }
+.genres h2 { text-align:center; margin-bottom:20px; }
+
+.genre-grid {
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(180px,1fr));
+    gap:20px;
+}
+
+/* Basic card */
+.card {
+    background: var(--genre-bg);
+    padding:45px 25px;
+    border-radius:6px;
+    text-align:center;
+    box-shadow:0 2px 6px rgba(0,0,0,0.1);
+    transition:0.3s;
+    background-size:cover;
+    background-position:center;
+    color:#0f0e0e;
+    font-weight:bold;
+    font-size:18px;
+}
+
+/* COLORS FOR EACH GENRE */
+.fiction {
+    background-color: #6b92c9;  
+    color: white;
+}
+
+.mystery {
+    background-color: #73b9a8;      
+    color: white;
+}
+
+.romance {
+    background-color: #9578d6;      
+    color: white;
+}
+
+.scifi {
+    background-color: #cd7dcf;      
+    color: white;
+}
+
+.history {
+    background-color: #b14d7f;     
+    color: white;
+}
+
+.selfhelp {
+    background-color: #c45454;      
+    color: white;
+}
+
+
+
+.card:hover {
+    transform: translateY(-6px);
+    filter:brightness(1.15);
+}
+
+/* WHY SECTION */
+.why { padding:30px; }
+.why h2 { text-align:center; margin-bottom:20px; }
+.why-flex {
+    display:flex;
+    flex-wrap:wrap;
+    gap:20px;
+    justify-content:center;
+}
+.why-box {
+    background: var(--why-bg);
+    padding:20px;
+    width:260px;
+    border-radius:6px;
+    text-align:center;
+    box-shadow:0 2px 6px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+.why-box:hover {
+    background:#dce7ea;
+    transform:translateY(-6px);
+}
+
+/* FORM */
+.form-section {
+    padding:30px;
+    background:white;
+    max-width:700px;
+    margin:0 auto;
+    border-radius:6px;
+}
+form { display:flex; flex-direction:column; gap:15px; }
+input, select, textarea {
+    padding:10px;
+    border:1px solid #ccc;
+    border-radius:4px;
+    font-size:14px;
+}
+input:focus, textarea:focus, select:focus {
+    border-color: var(--accent);
+    outline:none;
+}
+
+fieldset { border:1px solid #ccc; padding:10px; border-radius:4px; }
+legend { padding:0 6px; }
+
+button[type="submit"] {
+    padding:12px;
+    background: var(--primary);
+    color:white;
+    border:none;
+    border-radius:4px;
+    cursor:pointer;
+    transition:0.3s;
+}
+button[type="submit"]:hover { background: var(--accent); }
+
+/* FOOTER */
+footer {
+    background:var(--primary);
+    color:white;
+    padding:15px;
+    text-align:center;
+    margin-top:20px;
+}
+
+/* BREAKPOINTS */
+@media (min-width:600px) {
+    .hero h1 { font-size:48px; }
+}
+
+@media (min-width:900px) {
+    .wrapper { grid-template-columns:1fr; }
+}
